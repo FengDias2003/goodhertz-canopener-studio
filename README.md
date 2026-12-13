@@ -123,3 +123,4 @@ Save separate presets per model and switch between them from the preset menu.
 Goodhertz Canopener Studio is a product of Goodhertz, Inc. All trademarks belong to their respective owners. Feature availability and system behavior may change between releases, so check the vendor documentation for the current version.
 
 <!-- m:6022899253 -->
+
